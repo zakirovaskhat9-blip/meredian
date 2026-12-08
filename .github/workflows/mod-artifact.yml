@@ -1,0 +1,21 @@
+name: Download Meridian JAR
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'dist/*.jar'
+      - '.github/workflows/mod-artifact.yml'
+permissions:
+  contents: read
+jobs:
+  artifact:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Meridian-Fabric-1.21.11
+          path: dist/*.jar
+          if-no-files-found: error
+          compression-level: 0
