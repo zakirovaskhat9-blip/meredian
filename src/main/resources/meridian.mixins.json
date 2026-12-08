@@ -3,10 +3,11 @@
   "package": "studio.meridian.mixin",
   "compatibilityLevel": "JAVA_21",
   "client": [
-    "ClientTick",
-    "HudLayer"
+    "ClientTick"
+
   ],
   "injectors": {
     "defaultRequire": 1
   }
 }
+

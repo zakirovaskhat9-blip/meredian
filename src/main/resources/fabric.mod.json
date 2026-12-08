@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "meridian",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "name": "Meridian Studio",
   "environment": "client",
   "mixins": [
@@ -13,3 +13,4 @@
     "java": ">=21"
   }
 }
+

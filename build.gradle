@@ -1,5 +1,5 @@
 plugins { id 'fabric-loom' version '1.14.10' }
-version = '1.0.0'
+version = '1.0.1'
 group = 'studio.meridian'
 dependencies {
     minecraft 'com.mojang:minecraft:1.21.11'
@@ -8,4 +8,5 @@ dependencies {
 }
 java { toolchain.languageVersion = JavaLanguageVersion.of(21) }
 tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+
 

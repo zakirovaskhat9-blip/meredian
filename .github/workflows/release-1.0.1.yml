@@ -1,0 +1,15 @@
+name: Release Meridian Studio 1.0.1
+on:
+  push:
+    branches: [main]
+    paths: ['dist/meridian-1.0.1.jar']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create v1.0.1 dist/meridian-1.0.1.jar --target "$GITHUB_SHA" --title "Meridian Studio 1.0.1" --notes "Сглаженное меню без модулей и HUD. Minecraft 1.21.11, Fabric, Java 21."
