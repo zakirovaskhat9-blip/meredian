@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "meridian",
+  "version": "1.0.0",
+  "name": "Meridian Studio",
+  "environment": "client",
+  "mixins": [
+    "meridian.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21"
+  }
+}
